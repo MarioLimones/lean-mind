@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+pnpm-debug.log*
+
+# Dependencies
+node_modules/
+
+# Coverage
+coverage
+
+# Transpiled files
+build/
+
+# VS Code
+.vscode
+!.vscode/tasks.js
+
+# JetBrains IDEs
+.idea/
+
+# Optional npm cache directory
+.pnpm-store/
+
+# Optional eslint cache
+.eslintcache
+
+# Misc
+.DS_Store
+
+# SDD runtime artifacts
+.atl/
